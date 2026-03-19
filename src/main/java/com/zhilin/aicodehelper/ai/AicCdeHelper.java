@@ -18,12 +18,12 @@ public class AicCdeHelper {
     private ChatModel qwenChatModel;
 
 
-    public String chat(String message){
+    public String chat(String message) {
         UserMessage userMessage = UserMessage.from(message);
         ChatResponse chatResponse = qwenChatModel.chat(userMessage);
         AiMessage aiMessage = chatResponse.aiMessage();
         log.info("输出结果:{}", aiMessage.toString());
         return aiMessage.text();
-    };
+    }
 
 }
