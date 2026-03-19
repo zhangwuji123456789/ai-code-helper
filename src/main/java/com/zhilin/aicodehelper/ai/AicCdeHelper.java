@@ -21,7 +21,7 @@ public class AicCdeHelper {
         UserMessage userMessage = UserMessage.from(message);
         ChatResponse chatResponse = qwenChatModel.chat(userMessage);
         AiMessage aiMessage = chatResponse.aiMessage();
-        log.info("输出结果:{}", aiMessage.toString());
+        log.info("输出结果集:{}", aiMessage.toString());
         return aiMessage.text();
     }
 
