@@ -17,7 +17,6 @@ public class AicCdeHelper {
     @Resource
     private ChatModel qwenChatModel;
 
-
     public String chatM(String message) {
         UserMessage userMessage = UserMessage.from(message);
         ChatResponse chatResponse = qwenChatModel.chat(userMessage);
