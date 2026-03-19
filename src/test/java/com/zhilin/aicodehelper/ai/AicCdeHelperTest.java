@@ -14,7 +14,7 @@ class AicCdeHelperTest {
     @Test
     void chat() {
 
-        aicCdeHelper.chat("你好，我是无忌，以后你做我的好伙伴");
+        aicCdeHelper.chatM("你好，我是无忌，以后你做我的好伙伴");
 
     }
 }
